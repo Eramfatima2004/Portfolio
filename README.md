@@ -1,21 +1,24 @@
 # Developer Portfolio 🔥 
 
-
-## A clean, modern and responsive dev portfolio using Tailwind CSS & Next JS
-
+## A clean, modern and responsive dev portfolio using Tailwind CSS & Next JS, customized for Eram Fatima.
 
 <p align="center">
   <kbd>
-    <img src="https://s9.gifyu.com/images/overview.gif"></img>
+    <img src="overview.gif" alt="Portfolio Overview"></img>
   </kbd>
 </p>
 
-### Just Simple and well design portfolio to showcase works and skills
- - Useful for the freelancing journey 🚀. You can showcase your skills and the works you have done.   
- - Highly customizable portfolio. You can easily customize it as you want.     
+### Simple and well-designed portfolio to showcase works and skills
+- Useful for presenting your software engineering journey 🚀.
+- Shows your skills, bio, and project works.   
+- Highly customizable using Tailwind CSS and Next.js.     
+
+---
 
 ## Live Demo 🚀
-[don't click here](https://dhavalcode.com)
+*Link to your deployed Vercel site (e.g. `https://your-username.vercel.app`)*
+
+---
 
 ## Technologies Used 🖥️
 
@@ -26,19 +29,18 @@
 - [Framer Motion](https://www.framer.com/motion/)
 - [Iconify](https://iconify.design/)
 
-
+---
 
 ## Getting Started
 
 ```bash
 # Clone this repository
-git clone https://github.com/dhavalCode/dev-portfolio.git
+git clone https://github.com/Eramfatima2004/Eramfatima2004.git
 
 # Go into the repository
-cd dev-portfolio
+cd dev-portfolio-main
 
 # Setup default environment variables
-
 # For Linux
 cp env.example .env.local
 # For Windows
@@ -48,112 +50,66 @@ copy env.example .env.local
 npm install
 
 # Start a local dev server
-npm start
+npm run dev
 ```
+
+---
 
 ## Setup 
 
-- Create ENV File 
-
-```bash
-- dev-portfolio
-  - node_modules
-  - public
-  - src
-  - .env         <-- create it here
-  - env.example  <-- this is the base file
-  - .gitignore
-  - package-lock.json
-  - package.json
-```
+- Create an ENV File at the root of the project:
 
 ```env
-// .env
-EMAIL_SERVICE_ID= "YOUR SERVICE ID"
-EMAIL_TEMPLATE_ID= "YOUR TEMPLATE ID"
-PUBLIC_KEY= "YOUR PUBLIC KEY"
+EMAIL_SERVICE_ID="YOUR_EMAILJS_SERVICE_ID"
+EMAIL_TEMPLATE_ID="YOUR_EMAILJS_TEMPLATE_ID"
+PUBLIC_KEY="YOUR_EMAILJS_PUBLIC_KEY"
 ```
+
 - Email JS - [Sign Up](https://dashboard.emailjs.com/sign-up)
-- Quick Tutorial : https://youtu.be/I4DKr1JLC50
 
+---
 
+## Personal Customization Settings
 
-## Customize according to your need.
+The mock data configurations used for this portfolio are located in the following files:
 
-#### Personalize page content in `src/mock/profile.js` & modify it as per your need.
-
+#### 1. Profile Information (`src/mock/profile.js`)
 ```javascript
 export const SOCIAL_LINKS = [
   {
-    link: 'https://twitter.com/dhavalCode',         // <--- Social handle Link
-    icon: 'akar-icons:twitter-fill',          // <--- Iconify Icon name
-  },
-  {
-    link: 'https://github.com/dhavalcode',
+    link: 'https://github.com/Eramfatima2004/Eramfatima2004',
     icon: 'akar-icons:github-fill',
   },
   {
-    link: 'https://linkedin.com/in/dhavalcode',
+    link: 'https://www.linkedin.com/in/eram-fatima-1101b6331/',
     icon: 'akar-icons:linkedin-fill',
   },
 ];
 
-export const HERO_TITLES = ['Dhaval Patel', 'Full-stack Developer', 'Javascript Enthusiast'];
+export const HERO_TITLES = ['Eram Fatima', 'Full-stack Engineer', 'AI Enthusiast'];
 
 export const aboutParagraph =
-  'Highly motivated and enthusiastic Full Stack Developer with experience in designing, developing and maintaining web applications using technologies such as JavaScript, React, Node.js. ';
+  'Highly motivated and enthusiastic Full Stack Engineer with experience in designing, developing and maintaining web applications using technologies such as Generative AI, Typescript, React, Next.js, Node.js, Java.';
 
-export const contactEmail = 'works.dhaval@gmail.com';
+export const contactEmail = '26eramfatima12@gmail.com';
 
-export const documentTitle = 'Hello I am Dhaval Patel | Full Stack Developer | Javascript Enthusiast'
-
-
+export const documentTitle = 'Hello I am Eram Fatima | Full Stack Engineer | AI Enthusiast'
 ```
 
-#### Customize Project Section
+#### 2. Project List (`src/mock/projects.js`)
+- Includes **Full-Stack E-Commerce Web Application (MERN)**, **Summarization Hub**, **EcoSense Monitor**, and **WriterNest ✍️** (Ongoing).
+- Only displays GitHub icons and links, directing viewers to the source code repository.
 
- `/src/mock/projects.js`
- 
- - change projects with yours.
+#### 3. Tech Skills (`src/mock/tech-skills.js`)
+- Contains frontend and backend skills lists, ratings, and category descriptions.
 
-#### Customize Skill Section
-
- `/src/mock/tech-skills.js`
-  
-  - change skills with yours.
-  - You can easily add new skill, new icon by providing iconify icon name.
-  - example as below: 
-```javascript
-  {
-    label: 'Your Skill',
-    proficiency: '90%',
-    icon: 'icon',  // <-- find icon from iconnify
-    iconClasses: 'text-3xl', // <-- add classes
-  }
-```
-
-## Add more Lottie
-- checkout this directory `src/mock/lottie`
-- You can add more lottie in `.json` format and use it. 
-
+---
 
 ## Deploy on Vercel
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FdhavalCode%2Fdev-portfolio%2F)
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new). Vercel automatically detects Next.js configurations and builds it for you.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
-
-
-## For the Future
-If you want to add more, Please don't hesitate to open a [pull request](https://github.com/dhavalCode/dev-portfolio/pulls).
-
+---
 
 ##  👋 Get in Touch
 
-[![Twitter Follow](https://img.shields.io/twitter/follow/dhavalcode?style=social)](https://twitter.com/dhavalCode)
-
-[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dhavalcode) 
-
-
-
+[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eram-fatima-1101b6331/) 
